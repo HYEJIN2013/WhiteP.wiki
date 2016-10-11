@@ -1,1 +1,0 @@
-* [TEST1](https://github.com/HYEJIN2013/WhiteP/wiki/%ED%8C%80%EC%9B%90-%EC%9D%BC%EC%A0%95)
