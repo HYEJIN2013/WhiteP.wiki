@@ -1,1 +1,4 @@
 팀원 일정
+* [김혜진](https://github.com/HYEJIN2013/WhiteP/wiki/%ED%8C%80%EC%9B%90-%EC%9D%BC%EC%A0%95)
+* [김은지](https://github.com/HYEJIN2013/WhiteP/wiki/%EA%B9%80%EC%9D%80%EC%A7%80%EC%9D%BC%EC%A0%95)
+* [주형진](https://github.com/HYEJIN2013/WhiteP/wiki/%EC%A3%BC%ED%98%95%EC%A7%84%EC%9D%BC%EC%A0%95)
