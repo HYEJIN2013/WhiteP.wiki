@@ -13,5 +13,10 @@
 
 ***
 
+Log
+* [개발일지]()
+
+***
+
 참고자료
 * [참고 자료 링크](https://github.com/HYEJIN2013/WhiteP/wiki/%EC%B0%B8%EA%B3%A0%EB%A7%81%ED%81%AC%EB%AA%A8%EC%9D%8C)
